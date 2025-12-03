@@ -1,0 +1,19 @@
+.env
+
+# Node files
+node_modules/
+dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.sw?
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+.zed/

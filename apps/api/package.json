@@ -1,0 +1,25 @@
+{
+  "name": "api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && tsx esbuild.ts",
+    "dev": "tsx --env-file=.env src/index.ts"
+  },
+  "dependencies": {
+    "@fastify/swagger": "9.6.1",
+    "@fastify/swagger-ui": "5.2.3",
+    "db": "workspace:^",
+    "mq": "workspace:^",
+    "schemas": "workspace:^",
+    "logger": "workspace:^",
+    "drizzle-orm": "0.44.7",
+    "fastify": "5.6.2",
+    "fastify-type-provider-zod": "6.1.0",
+    "zod": "4.1.13",
+    "uuidv7": "1.1.0"
+  },
+  "devDependencies": {
+    "build": "workspace:^"
+  }
+}

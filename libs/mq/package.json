@@ -1,0 +1,16 @@
+{
+  "name": "mq",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "rabbitmq-client": "5.0.7",
+    "zod": "4.1.13",
+    "schemas": "workspace:^",
+    "logger": "workspace:^"
+  },
+  "devDependencies": {
+    "dotenv": "17.2.3"
+  }
+}

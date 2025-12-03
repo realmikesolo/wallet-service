@@ -1,0 +1,22 @@
+{
+  "name": "accounting",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && tsx esbuild.ts && cp -R ../../libs/db/drizzle ./dist/drizzle",
+    "dev": "tsx --env-file=.env src/index.ts"
+  },
+  "dependencies": {
+    "db": "workspace:^",
+    "mq": "workspace:^",
+    "schemas": "workspace:^",
+    "logger": "workspace:^",
+    "drizzle-orm": "0.44.7",
+    "postgres": "3.4.7",
+    "rabbitmq-client": "5.0.7",
+    "zod": "4.1.13"
+  },
+  "devDependencies": {
+    "build": "workspace:^"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "analytics",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && tsx esbuild.ts",
+    "dev": "tsx --env-file=.env src/index.ts"
+  },
+  "dependencies": {
+    "db": "workspace:^",
+    "mq": "workspace:^",
+    "schemas": "workspace:^",
+    "logger": "workspace:^",
+    "drizzle-orm": "0.44.7",
+    "zod": "4.1.13"
+  },
+  "devDependencies": {
+    "build": "workspace:^"
+  }
+}
